@@ -2,12 +2,12 @@
   "name": "IGC Media",
   "version": "1.0.0",
   "headline": "IGC Media",
-  "logo": "https://clientesigc.github.io/assets/logo.png",
-  "background": "https://clientesigc.github.io/assets/background.jpg",
+  "logo": "https://smantigaigc.github.io/assets/logo.png",
+  "background": "https://smantigaigc.github.io/assets/background.jpg",
   "cache": false,
-  "action": "link:https://clientesigc.github.io/app/",
+  "action": "link:https://smantigaigc.github.io/app/",
   "ready": {
-    "action": "link:https://clientesigc.github.io/app/"
+    "action": "link:https://smantigaigc.github.io/app/"
   },
   "menu": [
     {
@@ -17,9 +17,9 @@
       "focus": true,
       "execute": true,
       "data": {
-        "action": "link:https://clientesigc.github.io/app/",
+        "action": "link:https://smantigaigc.github.io/app/",
         "ready": {
-          "action": "link:https://clientesigc.github.io/app/"
+          "action": "link:https://smantigaigc.github.io/app/"
         },
         "pages": [
           {
@@ -32,9 +32,9 @@
                 "title": "IGC Media",
                 "headline": "Player Oficial",
                 "text": "Abrindo o player em tela cheia...",
-                "image": "https://clientesigc.github.io/assets/banner.png",
+                "image": "https://smantigaigc.github.io/assets/banner.png",
                 "imageFiller": "cover",
-                "action": "link:https://clientesigc.github.io/app/",
+                "action": "link:https://smantigaigc.github.io/app/",
                 "focus": true,
                 "execute": true
               },
@@ -46,7 +46,7 @@
                 "title": "Recarregar",
                 "headline": "Atualizar Player",
                 "text": "Reabrir o player web",
-                "action": "link:https://clientesigc.github.io/app/"
+                "action": "link:https://smantigaigc.github.io/app/"
               },
               {
                 "type": "default",
@@ -77,7 +77,7 @@
                 "color": "msx-black-soft",
                 "icon": "msx-red:play-arrow",
                 "title": "Abrindo IGC Media...",
-                "action": "link:https://clientesigc.github.io/app/",
+                "action": "link:https://smantigaigc.github.io/app/",
                 "execute": true
               }
             ]

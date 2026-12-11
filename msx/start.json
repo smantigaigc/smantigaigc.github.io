@@ -1,6 +1,6 @@
 {
   "name": "IGC Media",
   "version": "1.0.0",
-  "parameter": "content:https://clientesigc.github.io/msx/content.json",
+  "parameter": "content:https://smantigaigc.github.io/msx/content.json",
   "welcome": "none"
 }
